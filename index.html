@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Little Sicily Kitchen</title>
+    <style>
+      body {
+        margin: 0;
+        font-family: system-ui, sans-serif;
+        background: #fffaf3;
+        color: #333;
+        text-align: center;
+        line-height: 1.6;
+      }
+      header {
+        padding: 2rem 1rem;
+        background: #d66a2f;
+        color: white;
+      }
+      header h1 {
+        margin: 0;
+        font-size: 2rem;
+      }
+      header p {
+        margin: 0.5rem 0 0;
+        font-size: 1.1rem;
+      }
+      section {
+        padding: 3rem 1rem;
+        max-width: 600px;
+        margin: 0 auto;
+      }
+      h2 {
+        color: #d66a2f;
+        margin-bottom: 1rem;
+      }
+      .btn {
+        display: inline-block;
+        margin-top: 1rem;
+        padding: 0.75rem 1.25rem;
+        border-radius: 6px;
+        background: #d66a2f;
+        color: white;
+        text-decoration: none;
+        font-weight: 600;
+      }
+      footer {
+        padding: 1.5rem;
+        font-size: 0.9rem;
+        color: #666;
+        border-top: 1px solid #eee;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <img src="images/ChatGPT Image Sep 6, 2025, 09_58_34 AM.png" alt="" height="200px" />
+    </header>
+
+    <section></section>
+
+    <section>
+      <h2>About Us</h2>
+      <p>
+        We bring the taste of Sicily to the UK through market
+        stalls and small event catering. From cakes to calzone,
+        everything is freshly made with love and tradition.
+      </p>
+    </section>
+
+    <section>
+      <h2>Get in Touch</h2>
+      <p>For catering enquiries or market info, contact us:</p>
+      <p>
+        <a class="btn" href="mailto:littlesicilykitchen@gmail.com"
+          >Email Us</a
+        >
+      </p>
+    </section>
+
+    <footer>&copy; <span id="year"></span> Little Sicily Kitchen</footer>
+
+    <script>
+      document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>
